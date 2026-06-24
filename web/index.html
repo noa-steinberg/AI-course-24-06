@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>noamayar · Local Chat (Ollama)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">&#128172;</span>
+        <span class="title">Local Chat</span>
+      </div>
+      <div class="meta">
+        <span id="model-label" class="model">loading…</span>
+        <span id="backend-badge" class="badge badge-mock">mock</span>
+      </div>
+    </header>
+
+    <main id="messages" class="messages" aria-live="polite">
+      <!-- message bubbles are injected here by app.js -->
+    </main>
+
+    <div id="typing" class="typing hidden" aria-hidden="true">
+      <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+    </div>
+
+    <footer class="composer">
+      <button id="new-chat" class="btn-secondary" title="Start a new conversation">New chat</button>
+      <textarea
+        id="input"
+        class="input"
+        rows="1"
+        placeholder="Message your local model…  (Enter to send, Shift+Enter for newline)"
+        autocomplete="off"></textarea>
+      <button id="send" class="btn-primary">Send</button>
+    </footer>
+
+    <p class="hint">
+      Messages go to your <strong>local</strong> model via the Python backend, which makes the
+      key-based <code>Authorization: Bearer</code> call to Ollama. The browser never sees the key.
+    </p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
