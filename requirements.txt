@@ -1,0 +1,12 @@
+# noamayar-ex07 · version 3 (Web + Python backend) — pinned dependency set.
+#
+# The chat application ITSELF needs NO third-party packages: the backend is the
+# standard-library `http.server` (ThreadingHTTPServer) and the Ollama calls use
+# stdlib `urllib`; the front-end is plain HTML/CSS/JS served as static files.
+# Deliberately NO Flask/FastAPI — avoids Python-3.14 wheel issues and keeps the
+# app runnable on a bare venv. The packages below support only the engineering
+# deliverables (tests, coverage, experiment graphs). Install inside a venv:
+#     pip install -r requirements.txt
+pytest>=8.0          # test runner
+pytest-cov>=5.0      # coverage reporting
+matplotlib>=3.8      # experiment charts (experiments/run_experiments.py)

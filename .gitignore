@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environment (the assignment REQUIRES a venv, but we never commit it)
+.venv/
+venv/
+
+# Secrets — never commit real keys/tokens
+.env
+
+# OS
+Thumbs.db
+.DS_Store
