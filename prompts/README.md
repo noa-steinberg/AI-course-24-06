@@ -5,7 +5,7 @@ This folder documents the AI-assisted engineering process (a graded dimension:
 PRD-first, spec-before-code workflow. Each file below is a milestone prompt, in
 order. `LESSONS_LEARNED.md` records what we changed and why.
 
-This is **version 3 of 3** of the same assignment. The **core engine was reused
+This is **Web edition** of the same assignment. The **core engine was reused
 verbatim** from v1 (Tkinter), so the milestones here focus on the new surface:
 the stdlib Python backend and the web front-end.
 

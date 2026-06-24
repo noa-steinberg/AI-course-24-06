@@ -1,9 +1,9 @@
-# PRD — Local-LLM Desktop Chat (noamayar-ex07, version 3: Web + Python backend)
+# PRD — Local-LLM Desktop Chat (noastein-ex07, version 3: Web + Python backend)
 
 ## 1. Problem & goal
 Build a clean chat application with a graphical interface (in the spirit of the
 ChatGPT / Gemini / Claude **web** UIs) that talks to a **locally running LLM via
-Ollama**, using **direct, API-key-based HTTP calls**. This is **version 3 of 3**
+Ollama**, using **direct, API-key-based HTTP calls**. This is **Web edition**
 independent implementations of the same assignment; v1 is Tkinter, v2 is
 CustomTkinter, and **v3 is a web GUI (HTML/CSS/JS) served by a minimal Python
 backend** — the closest feel to the real web chat products. The key-based call to

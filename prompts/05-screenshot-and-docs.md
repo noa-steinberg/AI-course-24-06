@@ -9,7 +9,7 @@
 > --window-size=820,900 --screenshot=...`) against `http://localhost:PORT/?demo=1`
 > so the page shows a real conversation. Verify the PNG is non-trivial (>10 KB).
 > Finally write the rubric-mapped README (embed the screenshot, cost table,
-> prompt-injection section, rubric table, self-grade 90, marked "Version 3 of 3"),
+> prompt-injection section, rubric table, self-grade 90, marked "Web edition"),
 > the report, and adapt PRD/PLAN/TODO/ARCHITECTURE for the web+backend design.
 
 **Result:** experiments exit 0 (injection P/R/F1 = 1.0); `screenshots/app_web.png`

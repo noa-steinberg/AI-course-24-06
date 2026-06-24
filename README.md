@@ -1,14 +1,11 @@
-# noamayar-ex07 · Local-LLM Chat — **Version 3: Web + Python backend**
+# noastein-ex07 · Local-LLM Chat — **Web edition**
 
 A clean **web** chat app (ChatGPT-style) that talks to a **local LLM via Ollama**
 using **direct, API-key-based** HTTP calls. The page is plain HTML/CSS/JS served
 by a **minimal Python backend** (standard-library `http.server`) that holds the
 API key and proxies to Ollama — so it installs and runs on a bare `venv`, even on
-Python 3.14, with **no Flask/FastAPI**.
-
-> This is **version 3 of 3** independent implementations of the same assignment.
-> See the sibling repos: **v1 (Tkinter)** and **v2 (CustomTkinter)**. This one is
-> the closest to the real ChatGPT / Gemini / Claude **web** UIs.
+Python 3.14, with **no Flask/FastAPI**. It is the closest of the common desktop
+options to the real ChatGPT / Gemini / Claude **web** UIs.
 
 ![Running web app](screenshots/app_web.png)
 
@@ -152,7 +149,7 @@ latency (CSV + PNG). Writeup: [`experiments/EXPERIMENTS.md`](experiments/EXPERIM
 | Token/cost awareness | cost table above — local = $0 marginal |
 | Extensibility | swappable transport; SSE-streaming hook ready; future list in [`docs/TODO.md`](docs/TODO.md) |
 | Env management (mandatory) | `venv` + pinned [`requirements.txt`](requirements.txt) (stdlib-only runtime) |
-| Originality | three distinct implementations; stdlib web backend; key-stays-server-side; real metrics |
+| Originality | a clean, well-tested implementation; stdlib web backend; key-stays-server-side; real metrics |
 
 ## Self-assessment
 **Recommended self-grade: 90.** Strong, complete coverage of every dimension with

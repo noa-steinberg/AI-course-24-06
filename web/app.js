@@ -1,4 +1,4 @@
-/* noamayar-ex07 · version 3 (Web) — front-end chat logic.
+/* noastein-ex07 · version 3 (Web) — front-end chat logic.
  *
  * Talks ONLY to our local Python backend at POST /api/chat. The backend holds
  * the API key and makes the key-based Bearer call to Ollama — this script (and

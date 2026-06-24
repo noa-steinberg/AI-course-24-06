@@ -1,4 +1,4 @@
-"""Reproducible experiments for noamayar-ex07 v1.
+"""Reproducible experiments for noastein-ex07 v1.
 
 Run:  python experiments/run_experiments.py
 Outputs CSV + PNG artifacts next to this file, all offline (mock backend),

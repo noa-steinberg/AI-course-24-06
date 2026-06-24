@@ -1,4 +1,4 @@
-"""Entry point for the web local-LLM chat app (noamayar-ex07, version 3).
+"""Entry point for the web local-LLM chat app (noastein-ex07, version 3).
 
 Usage
 -----
@@ -6,7 +6,7 @@ Usage
     python app.py --port 9000     # serve on a chosen port
     python app.py --smoke         # headless one-shot through the engine (CI)
 
-Architecture (version 3 of 3): a **web GUI** (``web/index.html`` + ``style.css``
+Architecture (Web edition): a **web GUI** (``web/index.html`` + ``style.css``
 + ``app.js``) served by a **minimal stdlib Python backend** (``src/server.py``).
 The backend holds the API key and makes the genuine ``Authorization: Bearer``
 call to Ollama — the browser never sees the key (browser → backend → Ollama).
@@ -54,7 +54,7 @@ def serve(config: Config, port: int) -> int:
     server = create_server(config, port)
     actual_port = server.server_address[1]
     url = f"http://localhost:{actual_port}"
-    print(f"noamayar-ex07 web chat ({_describe(config)})")
+    print(f"noastein-ex07 web chat ({_describe(config)})")
     print(f"  serving on {url}   (Ctrl-C to stop)")
     print(f"  demo view: {url}/?demo=1")
     try:

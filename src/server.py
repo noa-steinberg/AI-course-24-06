@@ -94,7 +94,7 @@ def make_handler(config: Config):
     backend_kind = "mock" if isinstance(client, MockClient) else "live"
 
     class ChatHandler(BaseHTTPRequestHandler):
-        server_version = "noamayar-ex07-web/1.0"
+        server_version = "noastein-ex07-web/1.0"
 
         # -- helpers --------------------------------------------------------
         def _send_json(self, status: int, payload: dict) -> None:

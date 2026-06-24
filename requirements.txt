@@ -1,4 +1,4 @@
-# noamayar-ex07 · version 3 (Web + Python backend) — pinned dependency set.
+# noastein-ex07 · version 3 (Web + Python backend) — pinned dependency set.
 #
 # The chat application ITSELF needs NO third-party packages: the backend is the
 # standard-library `http.server` (ThreadingHTTPServer) and the Ollama calls use

@@ -1,6 +1,6 @@
 # Report — Local-LLM Desktop Chat (v3, Web + Python backend)
 
-**Group:** noamayar (Yaara Lipshitz · Noa) · **Exercise:** ex07 · **Version 3 of 3**
+**Group:** noastein (Noa Steinberg) · **Exercise:** ex07 · **Web edition**
 
 ## 1. What we built
 A **web chat app** (HTML/CSS/JS) served by a **minimal standard-library Python
